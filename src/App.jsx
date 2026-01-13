@@ -20,6 +20,7 @@ function App() {
     <>
       <div>
         <div className="card">
+            <p>Click and After a Second change the count:-  {count}</p>
           <button onClick={() => setCount((count) => count + 1)}>
             count is {count}
           </button>
